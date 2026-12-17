@@ -222,7 +222,7 @@
                 "codalTarget": {
                     "name": "codal-microbit-v3",
                     "url": "https://github.com/microbit-foundation/codal-microbit-v3",
-                    "branch": "pwm-bringup",
+                    "branch": "makecode-integration",
                     "type": "git"
                 },
                 "codalBinary": "MICROBIT",
